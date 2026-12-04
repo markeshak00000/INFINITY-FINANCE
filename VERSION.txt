@@ -1,0 +1,5 @@
+INFINITY FINANCE
+Version: 1.0.0
+Release type: Initial portfolio demonstration
+Developer: ENG. Mark Eshak
+Brand: INFINITY MEN2
