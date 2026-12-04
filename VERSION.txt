@@ -1,0 +1,5 @@
+INFINITY FINANCE
+Release: 2.2.0
+Entry point: index.html
+Distribution: standalone single-file web app + editable media and documentation
+Data storage: browser localStorage

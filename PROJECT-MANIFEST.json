@@ -1,0 +1,27 @@
+{
+  "name": "INFINITY FINANCE",
+  "version": "2.2.0",
+  "entry": "index.html",
+  "standalone": true,
+  "embedded_images": [
+    "original developer portrait",
+    "original company logo",
+    "custom finance hero artwork"
+  ],
+  "data_storage": "browser localStorage only",
+  "features": [
+    "dashboard",
+    "transactions",
+    "accounts",
+    "budgets",
+    "savings goals",
+    "reports",
+    "JSON backup/restore",
+    "CSV export",
+    "command palette",
+    "privacy display mode",
+    "local data integrity check",
+    "Arabic and English",
+    "responsive layout"
+  ]
+}
