@@ -1,0 +1,7 @@
+أصول الصور
+
+- developer-portrait.webp: صورة المطور الأصلية التي أرسلها صاحب المشروع.
+- infinity-men2-original-logo.webp: شعار INFINITY MEN2 الأصلي الذي أرسله صاحب المشروع.
+- finance-hero-art.webp: خلفية مالية بصرية صُممت خصيصًا للتطبيق.
+
+توجد نسخ مدمجة من الصور داخل index.html حتى يعمل كملف مستقل واحد.

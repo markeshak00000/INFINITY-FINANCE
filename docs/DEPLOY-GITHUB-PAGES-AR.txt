@@ -1,0 +1,12 @@
+نشر INFINITY FINANCE على GitHub Pages
+
+1. أنشئ مستودعًا عامًا باسم INFINITY-FINANCE (أو استخدم المستودع الذي أنشأته بالفعل).
+2. ارفع ملف index.html إلى الجذر مباشرة.
+3. افتح Settings ثم Pages.
+4. اختر Deploy from a branch.
+5. اختر main ثم /(root)، ثم Save.
+6. انتظر اكتمال GitHub Pages deployment من تبويب Actions أو Pages.
+7. افتح الرابط المتوقع:
+https://markeshak00000.github.io/INFINITY-FINANCE/
+
+تنبيه: لا يمكن تأكيد الرابط قبل نجاح النشر. لا ترفع ملفات `assets` إلزاميًا؛ الصور مدمجة داخل index.html. احتفظ بها منفصلة فقط إذا أردت تعديل الصور لاحقًا.

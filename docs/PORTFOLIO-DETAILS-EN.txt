@@ -1,0 +1,14 @@
+Project title:
+INFINITY FINANCE – Personal Finance & Budget Management Web Application
+
+Description:
+A bilingual personal finance web application for organizing accounts, income, expenses, transfers, category budgets and savings goals in one workspace. It includes a dashboard with monthly cash-flow indicators, spending insights, reports, charts, CSV export, JSON backup and restore, recurring transaction rules, and a local data integrity review. The interface supports Arabic and English, RTL/LTR layouts, light and dark themes, and responsive layouts for phones, tablets and desktop screens.
+
+Live preview:
+Add the actual GitHub Pages URL after deployment.
+
+Technologies:
+HTML5, CSS3, JavaScript, Responsive Web Design, LocalStorage, JSON, CSV Export, SVG, Data Validation.
+
+Important limitation:
+This is a local-first front-end application. It does not connect to banks, process payments or synchronize data to a cloud backend.
